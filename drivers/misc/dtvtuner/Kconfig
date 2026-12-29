@@ -1,0 +1,7 @@
+config DTVTUNER_PM
+	bool "DTV tuner power management driver"
+	depends on OF && PINCTRL
+	help
+	  Switches the supply of the ISDB-T tuner and exposes it to
+	  userspace as /dev/dtvtuner_pm*. The tuner itself is driven from
+	  userspace through spidev.
